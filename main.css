@@ -1,0 +1,102 @@
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+
+
+h1 {
+    font-size: 3em;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid;
+}
+
+
+
+.content-p {
+    padding: 15px;
+    margin: 20px;
+    background-color: rgb(129, 109, 97);
+    border: 1px solid;
+}
+
+
+
+.imgtxt {
+    position: relative;
+}
+
+
+
+.text {
+    position: absolute;
+    top: 430px;
+    left: 10px;
+    color: rgb(240, 240, 240);
+    font-size: 17px;
+}
+
+
+
+table {
+    width: 25%;
+    table-layout: fixed;
+    border: 5px solid rgb(129, 109, 97);
+    border-radius: 10px;
+    color: rgb(0, 0, 0);
+}
+
+th {
+    border: 5px solid rgb(129, 109, 97);
+    padding: 14px;
+    background-color: rgb(129, 109, 97);
+    text-align: center;
+}
+
+
+
+td {
+    border: 1px solid rgb(129, 109, 97);
+    padding: 7px;
+    background-color: rgb(129, 109, 97);
+}
+
+
+
+.hobbies1 {
+    color: rgb(129, 109, 97);
+    font-weight: bold;
+}
+
+
+
+label {
+    font-weight: bold;
+    color: rgb(129, 109, 97);
+}
+
+
+input[type="text"], input[type="email"] {
+    padding: 5px;
+    border: 2px solid rgb(129, 109, 97);
+    border-radius: 5px;
+    color: rgb(129, 109, 97);
+}
+
+
+input[type="submit"] {
+    background-color: rgb(129, 109, 97);
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+
+
+
